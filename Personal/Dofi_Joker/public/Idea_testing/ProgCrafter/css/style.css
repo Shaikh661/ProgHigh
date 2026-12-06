@@ -1,0 +1,26 @@
+/* ProgCrafter — base design tokens (ProgCraft identity: cream / brown / terracotta / olive / gold) */
+:root{
+  --cream:#faf5ec; --cream-2:#f3ebdc; --surface:#fffdf8; --line:#e6dccb;
+  --brown:#3d2b1f; --brown-2:#6b5444; --muted:#8c7a6b;
+  --terracotta:#c2623f; --terracotta-d:#a54e2f; --terracotta-l:#f6e3da;
+  --olive:#6b7a3a; --olive-d:#556230; --olive-l:#e8ecd6;
+  --gold:#b8892f; --gold-l:#f6ecd3; --danger:#b5382b; --danger-l:#f8dfdb; --info:#476b86; --info-l:#dfe9f1;
+  --radius:6px; --shadow:0 1px 2px rgba(61,43,31,.06),0 2px 8px rgba(61,43,31,.05);
+  --sidebar-w:262px; --header-h:62px;
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; --serif:'Cormorant Garamond',Georgia,serif; --hand:'Caveat',cursive;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font);font-size:14px;line-height:1.5;color:var(--brown);background:var(--cream)}
+h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.25}
+h1{font-family:var(--serif);font-size:30px;font-weight:700}
+h2{font-size:18px} h3{font-size:15px}
+a{color:var(--terracotta);text-decoration:none} a:hover{color:var(--terracotta-d)}
+p{margin:0 0 8px}
+img{max-width:100%;display:block}
+button{font-family:inherit}
+.muted{color:var(--muted)} .small{font-size:12px} .right{text-align:right} .nowrap{white-space:nowrap}
+.hidden{display:none!important}
+.flex{display:flex} .between{justify-content:space-between} .center{align-items:center} .gap{gap:12px} .wrap{flex-wrap:wrap}
+.mt{margin-top:16px} .mb{margin-bottom:16px}
+:focus-visible{outline:2px solid var(--terracotta);outline-offset:2px}

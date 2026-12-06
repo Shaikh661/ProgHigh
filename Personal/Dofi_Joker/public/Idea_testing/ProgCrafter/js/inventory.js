@@ -1,0 +1,27 @@
+/* Inventory + Fulfilment */
+(function (PC) {
+  PC.pages.inventory = function (c) {
+    var all = PC.getProducts(), items = all.filter(function (p) { return p.status !== 'deleted'; }), st = { tab: 'all', q: '' };
+    c.innerHTML = PC.pageHead('Inventory', [['Products'], ['Inventory']]) + PC.demoNote('stock adjustments are saved in this browser.') + '<div class="grid c4 mb" id="sum"></div><div class="card flush"><div style="padding:16px 16px 0"><div id="tabsEl"></div><div class="filter-bar mb"><input class="grow" type="search" id="q" placeholder="Search by product, ID or SKU"></div></div><div class="table-wrap"><table class="table"><thead><tr><th>Product</th><th>SKU</th><th>Category</th><th>Available Stock</th><th>Level</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div></div>';
+    var level = function (p) { return p.stock === 0 ? 'out' : p.stock <= 5 ? 'low' : 'in'; };
+    function draw() {
+      var n = function (k) { return items.filter(function (p) { return level(p) === k; }).length; };
+      c.querySelector('#sum').innerHTML = PC.stat('Total Units in Stock', items.reduce(function (a, p) { return a + p.stock; }, 0), '', 'box') + PC.stat('Available Products', n('in'), '', 'check', 'olive') + PC.stat('Low Stock', n('low'), '', 'zap', 'gold') + PC.stat('Out of Stock', n('out'), '', 'x');
+      PC.tabs(c.querySelector('#tabsEl'), [{ k: 'all', l: 'All', n: items.length }, { k: 'in', l: 'Available', n: n('in') }, { k: 'low', l: 'Low Stock', n: n('low') }, { k: 'out', l: 'Out of Stock', n: n('out') }], st.tab, function (k) { st.tab = k; draw(); });
+      var l = items.filter(function (p) { return (st.tab === 'all' || level(p) === st.tab) && (!st.q || (p.name + p.id + p.sku).toLowerCase().indexOf(st.q) > -1); });
+      c.querySelector('#rows').innerHTML = l.length ? l.map(function (p) { var lv = level(p);
+        return '<tr><td><div class="prod-cell"><img class="thumb" src="' + PC.prodImg(p) + '" alt=""><div><b>' + PC.esc(p.name) + '</b><div class="muted small">' + p.id + '</div></div></div></td><td>' + p.sku + '</td><td>' + p.category + '</td><td><b>' + p.stock + '</b></td><td>' + PC.badge(lv === 'out' ? 'Out of stock' : lv === 'low' ? 'Low stock' : 'In stock', lv === 'out' ? 'red' : lv === 'low' ? 'amber' : 'green') + '</td><td><button class="btn sm" data-adj="' + p.id + '">Adjust stock</button></td></tr>'; }).join('') : '<tr class="empty"><td colspan="6">No products found.</td></tr>';
+      c.querySelectorAll('[data-adj]').forEach(function (b) { b.onclick = function () { var p = all.filter(function (x) { return x.id === b.dataset.adj; })[0];
+        PC.modal({ title: 'Adjust stock: ' + p.name, body: '<p>Current stock: <b>' + p.stock + '</b></p><div class="form-grid"><div class="field"><label>Action</label><select id="ac"><option value="add">Add stock</option><option value="remove">Remove stock</option><option value="set">Set exact quantity</option></select></div><div class="field"><label>Quantity <span class="req">*</span></label><input type="number" id="qty" min="0" step="1" required><div class="err">Enter a whole number of 0 or more</div></div><div class="field full"><label>Reason</label><select id="rs"><option>New production batch</option><option>Stock count correction</option><option>Damaged / defective</option><option>Other</option></select></div></div>', confirmText: 'Update stock',
+          onConfirm: function (m) { if (!PC.validate(m)) return false; var q = parseInt(m.querySelector('#qty').value, 10), a = m.querySelector('#ac').value, ns = a === 'add' ? p.stock + q : a === 'remove' ? p.stock - q : q; if (ns < 0) { PC.toast('Stock cannot go below zero', 'error'); return false; } p.stock = ns; PC.saveProducts(all); draw(); PC.toast(p.name + ' stock is now ' + ns, 'success'); } }); }; });
+    }
+    c.querySelector('#q').oninput = function (e) { st.q = e.target.value.toLowerCase(); draw(); };
+    draw();
+  };
+
+  PC.pages.fulfilment = PC.crudPage({ key: 'fulfilment', title: 'Fulfilment', crumbs: [['Products'], ['Fulfilment']], singular: 'shipment', plural: 'shipments', addLabel: 'Create Shipment', idPrefix: 'SHP-', tabKey: 'status', searchKeys: ['name', 'courier', 'tracking'],
+    intro: 'Track parcels you have handed to couriers. Pair with Orders to mark items as shipped.',
+    data: [{ id: 'SHP-7001', name: 'Batch Dec-04 Karachi', courier: 'TCS', tracking: 'TCS884210', parcels: 5, status: 'In Transit' }, { id: 'SHP-7002', name: 'Batch Dec-02 Lahore', courier: 'Leopards', tracking: 'LP220981', parcels: 3, status: 'Delivered' }, { id: 'SHP-7003', name: 'Batch Dec-06 Islamabad', courier: 'TCS', tracking: 'TCS884977', parcels: 2, status: 'Awaiting Pickup' }],
+    columns: [{ k: 'id', label: 'Shipment' }, { k: 'name', label: 'Name' }, { k: 'courier', label: 'Courier' }, { k: 'tracking', label: 'Tracking #' }, { k: 'parcels', label: 'Parcels' }, { label: 'Status', render: function (r) { return PC.statusBadge(r.status === 'Delivered' ? 'delivered' : r.status === 'In Transit' ? 'shipped' : 'pending', r.status); } }],
+    fields: [{ id: 'name', label: 'Shipment name', required: true }, { id: 'courier', label: 'Courier', type: 'select', required: true, options: ['TCS', 'Leopards', 'M&P', 'Trax'] }, { id: 'tracking', label: 'Tracking number', required: true, minlength: 6 }, { id: 'parcels', label: 'Parcels', type: 'number', required: true, min: 1 }, { id: 'status', label: 'Status', type: 'select', options: ['Awaiting Pickup', 'In Transit', 'Delivered'] }] });
+})(window.PC);
