@@ -1,0 +1,38 @@
+ProgCraft product images: where each file came from
+Files were copied byte-for-byte from the supplied ZIPs (no re-encoding), only renamed/moved.
+
+Not used as product photos:
+  crochet assets/Product_1_pic1.jpg  - social-app screenshot with a timestamp/watermark bar (black mesh vest)
+  crochet assets/Product_9_pic2.jpg  - amigurumi pattern screenshot from a community post
+
+product id | file in this project | original file
+13 | images/products/crochet/product-001/checkerboard-vest-1.jpg | crochet assets/Product_1_pic3.jpg
+14 | images/products/crochet/product-002/granny-square-vest-1.jpg | crochet assets/Product_1_pic2.jpg
+15 | images/products/crochet/product-003/water-bottle-holder-1.jpg | crochet assets/Product_2_pic1.jpg
+15 | images/products/crochet/product-003/water-bottle-holder-2.jpg | crochet assets/Product_2_pic2.jpg
+16 | images/products/crochet/product-004/bonnet-1.jpg | crochet assets/Product_3_pic1.jpg
+17 | images/products/crochet/product-005/spiderweb-shawl-1.jpg | crochet assets/Product_3_pic2.jpg
+18 | images/products/crochet/product-006/flower-earrings-1.jpg | crochet assets/Product_4_pic1.jpg
+19 | images/products/crochet/product-007/flower-bracelet-1.jpg | crochet assets/Product_5_pic1.jpg
+20 | images/products/crochet/product-008/sun-hat-1.jpg | crochet assets/Product_6_pic1.jpg
+20 | images/products/crochet/product-008/sun-hat-2.jpg | crochet assets/Product_6_pic2.jpg
+21 | images/products/crochet/product-009/headphone-band-cover-1.jpg | crochet assets/Product_7_pic1.jpg
+22 | images/products/crochet/product-010/vinyl-coasters-tray-1.jpg | crochet assets/Product_8_pic1.jpg
+23 | images/products/crochet/product-011/vinyl-keychains-1.jpg | crochet assets/Product_8_pic2.jpg
+24 | images/products/crochet/product-012/amigurumi-cats-1.jpg | crochet assets/Product_9_pic1.jpg
+25 | images/products/crochet/product-013/bucket-hats-1.jpg | crochet assets/Product_10_pic1.jpg
+26 | images/products/crochet/product-014/beanies-1.jpg | crochet assets/Product_10_pic2.jpg
+27 | images/products/crochet/product-015/balaclava-masks-1.jpg | crochet assets/Product_11_pic_1.jpg
+28 | images/products/sculpture/product-001/paper-mache-snake-1.jpg | sculpture assets/Paper Mache Snake Sculpture_pic1.jpg
+29 | images/products/sculpture/product-002/abstract-face-set-1.jpg | sculpture assets/Abstract Face Sculptures Set of 3_pic1.jpg
+30 | images/products/sculpture/product-003/minimalist-ceramic-1.jpg | sculpture assets/Minimalist Ceramic Sculpture_pic1.jpg
+31 | images/products/sculpture/product-004/mosaic-bust-1.jpg | sculpture assets/Mosaic Bust Sculpture_pic1.jpg
+32 | images/products/sculpture/product-005/black-sculptural-mirror-1.jpg | sculpture assets/Black Sculptural Mirror_pic1.jpg
+33 | images/products/sculpture/product-006/moai-stone-head-1.jpg | sculpture assets/Moai Stone Head Sculpture_pic1.jpg
+34 | images/products/sculpture/product-007/abstract-wooden-1.jpg | sculpture assets/Abstract Wooden Sculpture_pic1.jpg
+35 | images/products/sculpture/product-008/balancing-wooden-stone-1.jpg | sculpture assets/Balancing Wooden Stone Sculpture_pic1.jpg
+36 | images/products/sculpture/product-009/madre-tierra-wood-lamp-1.jpg | sculpture assets/Madre Tierra Sculptural Wood Lamp_pic1.jpg
+37 | images/products/sculpture/product-010/mushroom-brush-organizer-1.jpg | sculpture assets/Mushroom Brush Organizer_pic1.jpg
+38 | images/products/sculpture/product-011/ceramic-glasses-holder-1.jpg | sculpture assets/Ceramic Glasses Holder Sculpture_pic1.jpg
+39 | images/products/sculpture/product-012/red-dragon-wall-1.jpg | sculpture assets/Red Dragon Wall Sculpture_pic1.jpg
+40 | images/products/sculpture/product-013/red-number-7-bowl-1.jpg | sculpture assets/Red Number 7 Decorative Ceramic Bowl_pic1.jpg

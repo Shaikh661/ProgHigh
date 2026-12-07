@@ -280,6 +280,674 @@ const productsData = [
       materials: '100% pure beeswax',
       process: 'Hand-dipped (set of four tapers)'
     }
+  },
+  // ===== Crochet & Sculpture catalogues (ids 13-40) =====
+  // Prices, stock, ratings, review counts and seller assignments are SAMPLE values for demonstration only.
+  // Descriptions describe only what is visible in the product photos.
+  {
+    id: 13,
+    name: 'Crochet Checkerboard Vest',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 78,
+    originalPrice: null,
+    rating: 4.8,
+    reviews: 64,
+    image: 'images/products/crochet/product-001/checkerboard-vest-1.jpg',
+    imageFocus: 'center 30%',
+    badge: 'Handmade',
+    description: 'A crocheted V-neck vest worked in a bold black-and-cream checkerboard pattern, shown layered over a white top.',
+    isNew: true,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0013',
+    stock: 6,
+    images: ['images/products/crochet/product-001/checkerboard-vest-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 14,
+    name: 'Crochet Granny Square Vest',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 85,
+    originalPrice: null,
+    rating: 4.7,
+    reviews: 41,
+    image: 'images/products/crochet/product-002/granny-square-vest-1.jpg',
+    imageFocus: 'center 35%',
+    badge: 'Handmade',
+    description: 'A crocheted vest assembled from granny-square motifs in brown, cream and white, shown layered over a collared shirt.',
+    isNew: true,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0014',
+    stock: 4,
+    images: ['images/products/crochet/product-002/granny-square-vest-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 15,
+    name: 'Crochet Water Bottle Holder',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 24,
+    originalPrice: 29,
+    rating: 4.6,
+    reviews: 132,
+    image: 'images/products/crochet/product-003/water-bottle-holder-1.jpg',
+    badge: 'Handmade',
+    description: 'Crocheted water bottle holders with a long strap for carrying over the shoulder. Shown in open-weave red, black, white and tan styles, plus a colour-block version with small bow details.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0015',
+    stock: 25,
+    images: ['images/products/crochet/product-003/water-bottle-holder-1.jpg', 'images/products/crochet/product-003/water-bottle-holder-2.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 16,
+    name: 'Crochet Bonnet',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 32,
+    originalPrice: null,
+    rating: 4.9,
+    reviews: 77,
+    image: 'images/products/crochet/product-004/bonnet-1.jpg',
+    imageFocus: 'center 40%',
+    badge: 'Handmade',
+    description: 'A crocheted triangular headscarf-style bonnet in cream with an open mesh pattern and small pink flowers along the edges.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0016',
+    stock: 10,
+    images: ['images/products/crochet/product-004/bonnet-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 17,
+    name: 'Crochet Spiderweb Shawl',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 58,
+    originalPrice: 72,
+    rating: 4.5,
+    reviews: 38,
+    image: 'images/products/crochet/product-005/spiderweb-shawl-1.jpg',
+    badge: 'Handmade',
+    description: 'A crocheted shawl worked in an intricate spiderweb lace pattern, shown in both black and white.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0017',
+    stock: 5,
+    images: ['images/products/crochet/product-005/spiderweb-shawl-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 18,
+    name: 'Crochet Flower Earrings',
+    creator: '',
+    sellerId: 'seller_002',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 18,
+    originalPrice: null,
+    rating: 4.8,
+    reviews: 156,
+    image: 'images/products/crochet/product-006/flower-earrings-1.jpg',
+    badge: 'Handmade',
+    description: 'Crocheted flower earrings in soft pink and deep brown, each finished with a small dome-shaped drop with metallic beads.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0018',
+    stock: 30,
+    images: ['images/products/crochet/product-006/flower-earrings-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 19,
+    name: 'Crochet Flower Bracelet',
+    creator: '',
+    sellerId: 'seller_002',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 16,
+    originalPrice: null,
+    rating: 4.7,
+    reviews: 98,
+    image: 'images/products/crochet/product-007/flower-bracelet-1.jpg',
+    imageFocus: 'center 45%',
+    badge: 'Handmade',
+    description: 'A delicate crocheted bracelet with tiny red berry details and green leaves, shown worn on the wrist.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0019',
+    stock: 28,
+    images: ['images/products/crochet/product-007/flower-bracelet-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 20,
+    name: 'Crochet Sun Hat',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 46,
+    originalPrice: null,
+    rating: 4.9,
+    reviews: 112,
+    image: 'images/products/crochet/product-008/sun-hat-1.jpg',
+    badge: 'Handmade',
+    description: 'A wide-brimmed crocheted hat in sunny yellow with a red band and a tie at the chin.',
+    isNew: true,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0020',
+    stock: 9,
+    images: ['images/products/crochet/product-008/sun-hat-1.jpg', 'images/products/crochet/product-008/sun-hat-2.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 21,
+    name: 'Crochet Headphone Band Cover',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 22,
+    originalPrice: null,
+    rating: 4.6,
+    reviews: 47,
+    image: 'images/products/crochet/product-009/headphone-band-cover-1.jpg',
+    badge: 'Handmade',
+    description: 'A crocheted red band cover that sits over the top of headphones, decorated with a white cross patch and small brown antler shapes.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0021',
+    stock: 14,
+    images: ['images/products/crochet/product-009/headphone-band-cover-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 22,
+    name: 'Crochet Vinyl Coasters and Tray',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 28,
+    originalPrice: 34,
+    rating: 4.8,
+    reviews: 83,
+    image: 'images/products/crochet/product-010/vinyl-coasters-tray-1.jpg',
+    badge: 'Handmade',
+    description: 'Six round crocheted coasters styled like vinyl records, each with a different coloured label, shown with a cream crocheted square tray with a small black arm detail.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0022',
+    stock: 15,
+    images: ['images/products/crochet/product-010/vinyl-coasters-tray-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 23,
+    name: 'Crochet Vinyl Record Keychains',
+    creator: '',
+    sellerId: 'seller_002',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 9,
+    originalPrice: null,
+    rating: 4.7,
+    reviews: 205,
+    image: 'images/products/crochet/product-011/vinyl-keychains-1.jpg',
+    badge: 'Handmade',
+    description: 'Round crocheted keychains styled like small vinyl records, in black with colourful centres, on metal key rings with music-note charms.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0023',
+    stock: 60,
+    images: ['images/products/crochet/product-011/vinyl-keychains-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 24,
+    name: 'Crochet Amigurumi Cats',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 26,
+    originalPrice: null,
+    rating: 4.9,
+    reviews: 174,
+    image: 'images/products/crochet/product-012/amigurumi-cats-1.jpg',
+    imageFocus: 'center 40%',
+    badge: 'Handmade',
+    description: 'Crocheted amigurumi cat figures sitting with their tails raised, shown in calico and grey tabby colouring.',
+    isNew: true,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0024',
+    stock: 12,
+    images: ['images/products/crochet/product-012/amigurumi-cats-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 25,
+    name: 'Crochet Bucket Hats',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 38,
+    originalPrice: null,
+    rating: 4.7,
+    reviews: 69,
+    image: 'images/products/crochet/product-013/bucket-hats-1.jpg',
+    badge: 'Handmade',
+    description: 'Crocheted bucket hats in checkerboard, striped and solid colourways, including lilac and yellow, teal, mustard and pink, green and white, and pale blue stripes.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0025',
+    stock: 18,
+    images: ['images/products/crochet/product-013/bucket-hats-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 26,
+    name: 'Crochet Beanies',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 30,
+    originalPrice: 36,
+    rating: 4.8,
+    reviews: 91,
+    image: 'images/products/crochet/product-014/beanies-1.jpg',
+    badge: 'Handmade',
+    description: 'Ribbed crocheted beanies in bold multi-colour stripes, in combinations of orange, blue, pink, yellow, red and brown.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0026',
+    stock: 22,
+    images: ['images/products/crochet/product-014/beanies-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 27,
+    name: 'Crochet Balaclava Masks',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Crochet',
+    categoryId: 'crochet',
+    price: 34,
+    originalPrice: null,
+    rating: 4.4,
+    reviews: 29,
+    image: 'images/products/crochet/product-015/balaclava-masks-1.jpg',
+    badge: 'Handmade',
+    description: 'Crocheted balaclava-style face masks in olive green, each with a contrasting coloured eye band in purple, red, blue or orange.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0027',
+    stock: 8,
+    images: ['images/products/crochet/product-015/balaclava-masks-1.jpg'],
+    details: {
+      process: 'Crocheted by hand'
+    }
+  },
+  {
+    id: 28,
+    name: 'Paper Mache Snake Sculpture',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 64,
+    originalPrice: null,
+    rating: 4.8,
+    reviews: 52,
+    image: 'images/products/sculpture/product-001/paper-mache-snake-1.jpg',
+    badge: 'Handmade',
+    description: 'A coiled cobra sculpture in paper mache, hand-painted in green with red and gold patterning.',
+    isNew: true,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0028',
+    stock: 5,
+    images: ['images/products/sculpture/product-001/paper-mache-snake-1.jpg'],
+    details: {
+      process: 'Paper mache'
+    }
+  },
+  {
+    id: 29,
+    name: 'Abstract Face Sculptures Set of 3',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 89,
+    originalPrice: 110,
+    rating: 4.7,
+    reviews: 73,
+    image: 'images/products/sculpture/product-002/abstract-face-set-1.jpg',
+    badge: 'Handmade',
+    description: 'A set of three abstract face sculptures in a stone-like finish, each on its own small plinth, with hands touching or covering the face in different poses.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0029',
+    stock: 7,
+    images: ['images/products/sculpture/product-002/abstract-face-set-1.jpg'],
+    details: {}
+  },
+  {
+    id: 30,
+    name: 'Minimalist Ceramic Sculpture',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 120,
+    originalPrice: null,
+    rating: 4.9,
+    reviews: 36,
+    image: 'images/products/sculpture/product-003/minimalist-ceramic-1.jpg',
+    badge: 'Handmade',
+    description: 'A minimalist white ceramic sculpture of a bird with folded wings, mounted on a light wooden block.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0030',
+    stock: 4,
+    images: ['images/products/sculpture/product-003/minimalist-ceramic-1.jpg'],
+    details: {
+      materials: 'Ceramic'
+    }
+  },
+  {
+    id: 31,
+    name: 'Mosaic Bust Sculpture',
+    creator: '',
+    sellerId: 'seller_002',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 145,
+    originalPrice: null,
+    rating: 4.8,
+    reviews: 44,
+    image: 'images/products/sculpture/product-004/mosaic-bust-1.jpg',
+    badge: 'Handmade',
+    description: 'A bust sculpture covered in mirrored mosaic tiles and topped with decorative discs that catch the light.',
+    isNew: true,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0031',
+    stock: 3,
+    images: ['images/products/sculpture/product-004/mosaic-bust-1.jpg'],
+    details: {
+      materials: 'Mirrored mosaic tiles'
+    }
+  },
+  {
+    id: 32,
+    name: 'Black Sculptural Mirror',
+    creator: '',
+    sellerId: 'seller_002',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 135,
+    originalPrice: 160,
+    rating: 4.7,
+    reviews: 58,
+    image: 'images/products/sculpture/product-005/black-sculptural-mirror-1.jpg',
+    badge: 'Handmade',
+    description: 'A round wall mirror in a black frame with sculpted snakes coiling around the edge.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0032',
+    stock: 6,
+    images: ['images/products/sculpture/product-005/black-sculptural-mirror-1.jpg'],
+    details: {}
+  },
+  {
+    id: 33,
+    name: 'Moai Stone Head Sculpture',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 76,
+    originalPrice: null,
+    rating: 4.6,
+    reviews: 61,
+    image: 'images/products/sculpture/product-006/moai-stone-head-1.jpg',
+    badge: 'Handmade',
+    description: 'A tabletop sculpture of a Moai-style head with a grey, stone-like finish.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0033',
+    stock: 9,
+    images: ['images/products/sculpture/product-006/moai-stone-head-1.jpg'],
+    details: {}
+  },
+  {
+    id: 34,
+    name: 'Abstract Wooden Sculpture',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 98,
+    originalPrice: null,
+    rating: 4.8,
+    reviews: 33,
+    image: 'images/products/sculpture/product-007/abstract-wooden-1.jpg',
+    badge: 'Handmade',
+    description: 'A tall, slender abstract sculpture in two-tone wood with a flowing silhouette, standing on a plain surface.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0034',
+    stock: 5,
+    images: ['images/products/sculpture/product-007/abstract-wooden-1.jpg'],
+    details: {
+      materials: 'Wood'
+    }
+  },
+  {
+    id: 35,
+    name: 'Balancing Wooden Stone Sculpture',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 82,
+    originalPrice: 95,
+    rating: 4.9,
+    reviews: 47,
+    image: 'images/products/sculpture/product-008/balancing-wooden-stone-1.jpg',
+    badge: 'Handmade',
+    description: 'A stack of smooth stone and wood forms balanced one above the other on a dark, organically shaped base.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0035',
+    stock: 6,
+    images: ['images/products/sculpture/product-008/balancing-wooden-stone-1.jpg'],
+    details: {}
+  },
+  {
+    id: 36,
+    name: 'Madre Tierra Sculptural Wood Lamp',
+    creator: '',
+    sellerId: 'seller_003',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 168,
+    originalPrice: null,
+    rating: 4.9,
+    reviews: 39,
+    image: 'images/products/sculpture/product-009/madre-tierra-wood-lamp-1.jpg',
+    badge: 'Handmade',
+    description: 'A freestanding lamp with a sculpted dark wood frame and a warm glow running through an organic, flowing opening.',
+    isNew: true,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0036',
+    stock: 3,
+    images: ['images/products/sculpture/product-009/madre-tierra-wood-lamp-1.jpg'],
+    details: {
+      materials: 'Wood'
+    }
+  },
+  {
+    id: 37,
+    name: 'Mushroom Brush Organizer',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 36,
+    originalPrice: null,
+    rating: 4.7,
+    reviews: 88,
+    image: 'images/products/sculpture/product-010/mushroom-brush-organizer-1.jpg',
+    badge: 'Handmade',
+    description: 'A sculpted mushroom with a pink, white-spotted cap and holes for holding paintbrushes, set on a mossy green base.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0037',
+    stock: 16,
+    images: ['images/products/sculpture/product-010/mushroom-brush-organizer-1.jpg'],
+    details: {}
+  },
+  {
+    id: 38,
+    name: 'Ceramic Glasses Holder Sculpture',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 29,
+    originalPrice: null,
+    rating: 4.6,
+    reviews: 72,
+    image: 'images/products/sculpture/product-011/ceramic-glasses-holder-1.jpg',
+    badge: 'Handmade',
+    description: 'A cream ceramic sculpture shaped like a nose that holds a pair of eyeglasses.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0038',
+    stock: 20,
+    images: ['images/products/sculpture/product-011/ceramic-glasses-holder-1.jpg'],
+    details: {
+      materials: 'Ceramic'
+    }
+  },
+  {
+    id: 39,
+    name: 'Red Dragon Wall Sculpture',
+    creator: '',
+    sellerId: 'seller_002',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 185,
+    originalPrice: 220,
+    rating: 4.8,
+    reviews: 51,
+    image: 'images/products/sculpture/product-012/red-dragon-wall-1.jpg',
+    badge: 'Handmade',
+    description: 'A wall-mounted red dragon head sculpture with detailed scales and horns, mounted on a dark shield-shaped plaque.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0039',
+    stock: 2,
+    images: ['images/products/sculpture/product-012/red-dragon-wall-1.jpg'],
+    details: {}
+  },
+  {
+    id: 40,
+    name: 'Red Number 7 Decorative Ceramic Bowl',
+    creator: '',
+    sellerId: 'seller_001',
+    category: 'Sculpture',
+    categoryId: 'sculpture',
+    price: 22,
+    originalPrice: null,
+    rating: 4.7,
+    reviews: 95,
+    image: 'images/products/sculpture/product-013/red-number-7-bowl-1.jpg',
+    badge: 'Handmade',
+    description: 'A small round red ceramic bowl with a white circle and the number 7 in the centre, styled like a pool ball.',
+    isNew: false,
+    homeFeatured: false,
+    status: 'active',
+    sku: 'PC-0040',
+    stock: 18,
+    images: ['images/products/sculpture/product-013/red-number-7-bowl-1.jpg'],
+    details: {
+      materials: 'Ceramic'
+    }
   }
 ];
 
@@ -357,6 +1025,35 @@ productsData.forEach(p => {
   if (seller) p.creator = seller.shop;
 });
 
+// Every product carries a categoryId slug (e.g. 'crochet'). Older products only
+// had a display name in `category`, so derive the slug once here.
+productsData.forEach(p => {
+  if (!p.categoryId) p.categoryId = String(p.category).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (!p.status) p.status = 'active';
+});
+
+// Categories that have their own catalogue page. Anything else still uses the
+// homepage filter (index.html?category=...).
+const CATALOGUE_PAGES = {
+  crochet: 'crochet.html',
+  sculpture: 'sculpture.html'
+};
+
+function categoryUrl(product) {
+  return CATALOGUE_PAGES[product.categoryId] || `index.html?category=${encodeURIComponent(product.category)}#products`;
+}
+
+function getProductsByCategoryId(categoryId) {
+  return productsData.filter(p => p.categoryId === categoryId && p.status === 'active');
+}
+
+// The homepage "Made With a Story" grid keeps showing its curated set by default;
+// products flagged homeFeatured:false are reached through their category pages,
+// the category filter, or search.
+function getHomeDefaultProducts() {
+  return productsData.filter(p => p.homeFeatured !== false);
+}
+
 
 // ===== STATE =====
 const CART_STORAGE_KEY = 'progcraft_cart';
@@ -419,14 +1116,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
   showSkeleton();
 
+  updateHomeCategoryCounts();
+
   setTimeout(() => {
     hideSkeleton();
-    renderProducts(productsData);
+    renderProducts(getHomeDefaultProducts());
     renderCreators();
     initScrollAnimations();
     applyUrlParams();
   }, 600);
 });
+
+// Category cards with data-category-count show the real number of listings.
+function updateHomeCategoryCounts() {
+  document.querySelectorAll('[data-category-count]').forEach(el => {
+    const n = getProductsByCategoryId(el.dataset.categoryCount).length;
+    el.textContent = `${n} ${n === 1 ? 'product' : 'products'}`;
+  });
+}
 
 // Lets other pages deep-link into the homepage: index.html?category=Pottery,
 // ?seller=seller_001, ?q=vase, or index.html#creators
@@ -531,7 +1238,7 @@ function initSearch() {
     if (!onHomepage) return;
     const query = e.target.value.toLowerCase().trim();
     if (query === '') {
-      filteredProducts = [...productsData];
+      filteredProducts = getHomeDefaultProducts();
     } else {
       filteredProducts = productsData.filter(p =>
         p.name.toLowerCase().includes(query) ||
@@ -574,7 +1281,7 @@ function renderProducts(products) {
 // Single source of truth for the product card markup (homepage grid and
 // the "Related products" section on the product page).
 function productCardHTML(product, index = 0, options = {}) {
-  const { reveal = true } = options;
+  const { reveal = true, viewButton = false } = options;
   const isWishlisted = wishlist.includes(product.id);
   const starsHtml = generateStars(product.rating);
   const revealClass = reveal ? `reveal reveal-delay-${(index % 4) + 1}` : '';
@@ -585,7 +1292,7 @@ function productCardHTML(product, index = 0, options = {}) {
     <div class="product-card ${revealClass}" data-product-id="${product.id}">
       <div class="product-card-image">
         <a href="${url}" aria-label="View ${product.name}" tabindex="-1">
-          <img src="${product.image}" alt="${product.name}" loading="lazy">
+          <img src="${product.image}" alt="${product.name}" loading="lazy"${product.imageFocus ? ` style="object-position:${product.imageFocus}"` : ''}>
         </a>
         
         <div class="product-badge">
@@ -616,6 +1323,7 @@ function productCardHTML(product, index = 0, options = {}) {
           $${product.price.toFixed(2)}
           ${product.originalPrice ? `<span class="original-price">$${product.originalPrice.toFixed(2)}</span>` : ''}
         </div>
+        ${viewButton ? `<a class="btn btn-secondary btn-sm product-view-btn" href="${url}">View Product</a>` : ''}
       </div>
     </div>
   `;
@@ -652,7 +1360,8 @@ function applyFilters() {
   const price = document.getElementById('filter-price').value;
   const sort = document.getElementById('filter-sort').value;
   
-  let results = [...productsData];
+  const isDefaultView = category === 'all' && price === 'all' && sort === 'featured';
+  let results = isDefaultView ? getHomeDefaultProducts() : [...productsData];
   
   // Category filter
   if (category !== 'all') {
@@ -704,8 +1413,8 @@ function resetFilters() {
   document.getElementById('filter-category').value = 'all';
   document.getElementById('filter-price').value = 'all';
   document.getElementById('filter-sort').value = 'featured';
-  filteredProducts = [...productsData];
-  renderProducts(productsData);
+  filteredProducts = getHomeDefaultProducts();
+  renderProducts(filteredProducts);
 }
 
 
@@ -962,6 +1671,12 @@ function renderCreators() {
 function showCreatorProfile(creatorId) {
   const creator = getSellerById(creatorId);
   if (!creator) return;
+  
+  // Catalogue and product pages have no homepage grid: hand off to the homepage.
+  if (!document.getElementById('filter-category')) {
+    window.location.href = `index.html?seller=${encodeURIComponent(creatorId)}`;
+    return;
+  }
   
   // Filter products by this creator
   document.getElementById('filter-category').value = 'all';

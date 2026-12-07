@@ -1,0 +1,281 @@
+/* ===================================================
+   CATEGORY CATALOGUE PAGES (crochet.html, sculpture.html)
+   Loaded after styles.css. Reuses its design tokens and the
+   shared .products-grid / .product-card components.
+   =================================================== */
+
+[hidden] { display: none !important; }
+
+.catalogue {
+  padding-top: calc(var(--navbar-height) + var(--space-lg));
+  padding-bottom: var(--space-4xl);
+}
+
+.catalogue a:focus-visible,
+.catalogue button:focus-visible,
+.catalogue select:focus-visible,
+.catalogue input:focus-visible {
+  outline: 2px solid var(--terracotta);
+  outline-offset: 2px;
+}
+
+/* ---------- Breadcrumb ---------- */
+.cat-breadcrumb { margin-bottom: var(--space-lg); }
+.cat-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--olive);
+}
+.cat-breadcrumb li + li::before { content: '/'; margin-right: 6px; color: var(--beige); }
+.cat-breadcrumb a:hover { color: var(--terracotta); text-decoration: underline; }
+.cat-breadcrumb [aria-current="page"] span { color: var(--brown); font-weight: 500; }
+
+/* ---------- Hero ---------- */
+.cat-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: var(--space-2xl);
+  padding: var(--space-3xl);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  margin-bottom: var(--space-3xl);
+}
+
+.cat-hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.6rem, 5vw, 4.2rem);
+  font-weight: 600;
+  line-height: 1.05;
+  margin-bottom: var(--space-md);
+}
+
+.cat-hero-intro {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 34rem;
+  margin-bottom: var(--space-lg);
+}
+
+.cat-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.cat-hero-count {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: var(--radius-xl);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+.cat-hero-count strong {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.cat-hero-art { position: relative; }
+.cat-hero-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ----- Crochet: soft, craft-oriented ----- */
+.catalogue--crochet .cat-hero {
+  background:
+    radial-gradient(circle at 2% 100%, rgba(196, 131, 106, 0.2) 0 110px, transparent 111px),
+    radial-gradient(circle at 92% 88%, rgba(154, 151, 120, 0.22) 0 120px, transparent 121px),
+    var(--beige-light);
+  border: 2px dashed rgba(169, 96, 69, 0.4);   /* reads like a row of stitches */
+  outline: 6px solid var(--cream);
+  outline-offset: -12px;
+}
+.catalogue--crochet .cat-hero-title { color: var(--brown); }
+.catalogue--crochet .cat-hero-intro { color: var(--brown-light); }
+.catalogue--crochet .cat-hero-count { background: var(--white); color: var(--olive-dark); border: 1.5px dashed rgba(169, 96, 69, 0.45); }
+.catalogue--crochet .cat-hero-art {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+.catalogue--crochet .cat-hero-art .art-tile {
+  aspect-ratio: 1;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  border: 4px solid var(--white);
+  box-shadow: var(--shadow-md);
+}
+.catalogue--crochet .cat-hero-art .art-tile:nth-child(1) { transform: rotate(-4deg); }
+.catalogue--crochet .cat-hero-art .art-tile:nth-child(2) { transform: translateY(24px) rotate(3deg); }
+.catalogue--crochet .cat-hero-art .art-tile:nth-child(3) { transform: translateY(-8px) rotate(2deg); }
+.catalogue--crochet .cat-hero-art .art-tile:nth-child(4) { transform: translateY(16px) rotate(-3deg); }
+
+.catalogue--crochet .catalogue-grid .product-card {
+  border-radius: 24px;
+  border: 1.5px dashed rgba(169, 96, 69, 0.28);
+}
+.catalogue--crochet .catalogue-grid .product-card:hover { border-color: rgba(169, 96, 69, 0.5); }
+.catalogue--crochet .catalogue-grid .product-card-image { border-radius: 22px 22px 0 0; }
+
+/* ----- Sculpture: clean, editorial ----- */
+.catalogue--sculpture .cat-hero {
+  background: var(--brown);
+  color: var(--cream);
+  border-radius: var(--radius-md);
+}
+.catalogue--sculpture .cat-hero::after {          /* thin gold keyline, like a gallery frame */
+  content: '';
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(200, 169, 110, 0.45);
+  border-radius: 6px;
+  pointer-events: none;
+}
+.catalogue--sculpture .cat-hero .section-label { color: var(--gold); }
+.catalogue--sculpture .cat-hero-title { color: var(--cream-light); letter-spacing: -0.01em; }
+.catalogue--sculpture .cat-hero-intro { color: var(--beige); }
+.catalogue--sculpture .cat-hero-count { background: transparent; color: var(--gold-light); border: 1px solid rgba(200, 169, 110, 0.55); }
+.catalogue--sculpture .cat-hero-art {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  align-items: end;
+}
+.catalogue--sculpture .cat-hero-art .art-tile {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 999px 999px 4px 4px;               /* arched niche */
+  background: var(--cream-dark);
+}
+.catalogue--sculpture .cat-hero-art .art-tile:nth-child(2) { aspect-ratio: 3 / 3.6; }
+
+.catalogue--sculpture .catalogue-grid .product-card {
+  border-radius: 4px;
+  box-shadow: none;
+  border: 1px solid rgba(74, 36, 24, 0.12);
+}
+.catalogue--sculpture .catalogue-grid .product-card:hover { box-shadow: var(--shadow-lg); }
+.catalogue--sculpture .catalogue-grid .product-card-image { background: var(--cream-dark); }
+.catalogue--sculpture .catalogue-grid .product-name { font-family: var(--font-heading); font-size: 1.2rem; }
+
+/* ---------- Toolbar ---------- */
+.cat-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+.cat-chip {
+  padding: 7px 18px;
+  border-radius: var(--radius-xl);
+  border: 1.5px solid rgba(74, 36, 24, 0.18);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--brown);
+  background: transparent;
+  transition: var(--transition-base);
+}
+.cat-chip:hover { border-color: var(--terracotta); color: var(--terracotta); }
+.cat-chip[aria-current="page"] { background: var(--brown); border-color: var(--brown); color: var(--cream); }
+
+.cat-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+.cat-search {
+  position: relative;
+  flex: 1 1 260px;
+  max-width: 380px;
+}
+.cat-search svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--olive);
+  stroke-width: 2;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+.cat-search input {
+  width: 100%;
+  padding: 10px 16px 10px 42px;
+  border: 1.5px solid var(--beige);
+  border-radius: var(--radius-xl);
+  background: var(--white);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--brown);
+}
+.cat-search input::placeholder { color: var(--olive-light); }
+.cat-search input:focus { border-color: var(--terracotta); }
+
+.cat-toolbar-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-left: auto;
+}
+
+.cat-status {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+  font-size: 0.85rem;
+  color: var(--olive);
+}
+.cat-status [data-sample-note] { font-style: italic; }
+
+/* ---------- Grid + cards ---------- */
+.catalogue-grid .product-card { cursor: pointer; }
+.catalogue-grid .product-card-image { aspect-ratio: 4 / 5; }   /* same crop for every photo */
+.catalogue-grid .product-card { display: flex; flex-direction: column; }
+.catalogue-grid .product-card-info { display: flex; flex-direction: column; flex: 1; }
+.catalogue-grid .product-price { margin-bottom: var(--space-md); }
+.catalogue-grid .product-view-btn {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: auto;           /* buttons line up along the bottom of each row */
+}
+
+/* ---------- Empty state ---------- */
+.cat-empty { text-align: center; padding: 60px 20px; }
+.cat-empty h3 {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  margin-bottom: var(--space-sm);
+}
+.cat-empty p { color: var(--olive); margin-bottom: var(--space-lg); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .cat-hero { grid-template-columns: 1fr; padding: var(--space-2xl) var(--space-lg); gap: var(--space-xl); }
+  .cat-hero-art { max-width: 420px; }
+  .cat-toolbar-right { margin-left: 0; width: 100%; }
+  .cat-search { max-width: none; }
+}
+@media (max-width: 520px) {
+  .catalogue .container { padding-left: var(--space-md); padding-right: var(--space-md); }
+  .cat-hero { padding: var(--space-xl) var(--space-md); }
+  .cat-toolbar-right .filter-select { flex: 1 1 140px; }
+  .catalogue--crochet .cat-hero-art .art-tile:nth-child(n+3) { display: none; }   /* shorter hero on phones */
+}
+@media (prefers-reduced-motion: reduce) {
+  .catalogue--crochet .cat-hero-art .art-tile { transform: none !important; }
+}

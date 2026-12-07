@@ -172,7 +172,7 @@
       `<li><a href="index.html#products">Shop</a></li>`
     ];
     if (product) {
-      items.push(`<li><a href="index.html?category=${encodeURIComponent(product.category)}#products">${esc(product.category)}</a></li>`);
+      items.push(`<li><a href="${esc(categoryUrl(product))}">${esc(product.category)}</a></li>`);
       items.push(`<li aria-current="page"><span>${esc(product.name)}</span></li>`);
     } else {
       items.push(`<li aria-current="page"><span>Product not found</span></li>`);
@@ -266,7 +266,7 @@
           ${product.isNew ? '<span class="pdp-badge pdp-badge-accent">New</span>' : ''}
         </div>
 
-        <a class="pdp-category" href="index.html?category=${encodeURIComponent(product.category)}#products">${esc(product.category)}</a>
+        <a class="pdp-category" href="${esc(categoryUrl(product))}">${esc(product.category)}</a>
         <h1 class="pdp-title">${esc(product.name)}</h1>
 
         <div class="pdp-rating">

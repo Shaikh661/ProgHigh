@@ -2471,3 +2471,44 @@ ul, ol {
 @media (max-width: 360px) {
   .navbar-logo-text { font-size: 0.95rem; max-width: 84px; }
 }
+
+
+/* ===================================================
+   CATEGORY CARDS WITH THEIR OWN CATALOGUE PAGE (Crochet, Sculpture)
+   =================================================== */
+a.category-card { display: block; color: inherit; }
+
+.category-card--catalogue::before {
+  background: linear-gradient(to top, rgba(44, 24, 16, 0.85) 0%, rgba(44, 24, 16, 0.25) 55%, rgba(44, 24, 16, 0.02) 100%);
+}
+
+.category-card-desc {
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: rgba(245, 235, 221, 0.85);
+  margin: 6px 0 8px;
+}
+
+.category-card-cta {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--gold-light);
+  letter-spacing: 0.02em;
+}
+
+.category-card--catalogue:hover .category-card-cta { text-decoration: underline; }
+
+.category-card--catalogue:focus-visible {
+  outline: 2px solid var(--terracotta);
+  outline-offset: 3px;
+}
+
+/* Ten categories divide evenly into five columns on wide screens */
+@media (min-width: 1025px) {
+  .categories-grid { grid-template-columns: repeat(5, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .category-card-desc { display: none; }
+}
