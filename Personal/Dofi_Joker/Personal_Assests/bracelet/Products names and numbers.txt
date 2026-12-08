@@ -1,0 +1,21 @@
+product 1: Italian Charm Bracelet_pic1
+product 2: Crochet Friendship Bracelets_pic1
+product 3: Avatar Four Nation Bracelet_pic1
+product 4: Bohemian Macrame Stacking Bracelet Set_pic1
+product 5: Blue and White Woven Friendship Bracelets_pic1
+product 6: Dainty Crystal Beaded Bracelet_pic1
+product 7: Italian Charm Bracelet Silver_pic1
+product 8: Four Nation Symbol Pendant Bracelet_pic1
+product 9: Black and Blue Beaded Bracelet_pic1
+product 10: Multicolor Crystal Beaded Bracelet Stack_pic1
+product 11: Colorful Seed Bead Bracelet Stack_pic1
+product 12: Italian Charm Bracelet Set_pic1
+product 13: Italian Charm Bracelet with Flag Charms_pic1
+product 14: Gold Italian Charm Bracelet_pic1
+product 15: Brown Braided Leather Cord Bracelet_pic1
+product 16: Negarin Beaded Bracelet_pic1
+product 17: Pool Night Billiard Ball Bracelet_pic1
+product 18: Blue Seed Bead Bracelet_pic1
+product 19: Minimalist Stone Bead Bracelet_pic1
+product 20: Celestial Crystal Beaded Bracelet_pic1
+
