@@ -1,0 +1,208 @@
+/* ===================================================
+   CROCHET CATALOG — pages/pages.html and category pages
+   Loaded after styles.css. Reuses the existing design tokens
+   (colours, fonts, radii, shadows) so it sits inside the same design.
+   =================================================== */
+
+.catalog {
+  padding-top: calc(var(--navbar-height) + var(--space-xl));
+  padding-bottom: var(--space-4xl);
+}
+
+/* --- Breadcrumb (matches the PDP breadcrumb) --- */
+.catalog-breadcrumb { margin-bottom: var(--space-lg); }
+
+.catalog-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.82rem;
+  color: var(--olive);
+}
+
+.catalog-breadcrumb li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.catalog-breadcrumb li + li::before {
+  content: '/';
+  color: var(--beige);
+}
+
+.catalog-breadcrumb a:hover {
+  color: var(--terracotta);
+  text-decoration: underline;
+}
+
+.catalog-breadcrumb [aria-current="page"] span {
+  color: var(--brown);
+  font-weight: 500;
+}
+
+/* --- Hero --- */
+.catalog-hero {
+  max-width: 780px;
+  margin-bottom: var(--space-2xl);
+}
+
+.catalog-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(2.3rem, 5vw, 3.6rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--brown);
+  margin-bottom: var(--space-md);
+}
+
+.catalog-lede {
+  font-size: 1.05rem;
+  font-weight: 300;
+  color: var(--olive);
+  line-height: 1.7;
+  max-width: 640px;
+}
+
+.catalog-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+}
+
+.catalog-stat {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--white);
+  border: 1px solid var(--beige);
+  border-radius: var(--radius-xl);
+  font-size: 0.82rem;
+  color: var(--olive-dark);
+}
+
+.catalog-stat strong {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--brown);
+}
+
+/* --- Category pills --- */
+.catalog-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-2xl);
+}
+
+.catalog-nav a {
+  padding: 7px 16px;
+  background: var(--white);
+  border: 1.5px solid var(--beige);
+  border-radius: var(--radius-xl);
+  font-size: 0.8rem;
+  color: var(--olive-dark);
+}
+
+.catalog-nav a:hover {
+  border-color: var(--terracotta-light);
+  color: var(--brown);
+}
+
+.catalog-nav a[aria-current="page"] {
+  background: var(--brown);
+  border-color: var(--brown);
+  color: var(--cream);
+}
+
+/* --- Category cards (pages.html) --- */
+.catalog-categories { margin-bottom: var(--space-3xl); }
+
+.catalog-card { display: block; }
+
+.catalog-card .category-card-image {
+  position: absolute;
+  inset: 0;
+}
+
+/* --- Product sections --- */
+.catalog-section {
+  padding-top: var(--space-2xl);
+}
+
+.catalog-section + .catalog-section {
+  border-top: 1px solid rgba(74, 36, 24, 0.08);
+}
+
+.catalog-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.catalog-section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 600;
+  color: var(--brown);
+  line-height: 1.2;
+}
+
+.catalog-count {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.78rem;
+  color: var(--olive-light);
+}
+
+.catalog-link {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--terracotta);
+}
+
+.catalog-link:hover { text-decoration: underline; }
+
+.catalog-page .products-grid { margin-top: var(--space-sm); }
+
+.catalog-empty {
+  grid-column: 1 / -1;
+  padding: var(--space-2xl);
+  text-align: center;
+  color: var(--olive);
+  font-style: italic;
+  background: var(--white);
+  border: 1px dashed var(--beige);
+  border-radius: var(--radius-lg);
+}
+
+/* --- Category pages --- */
+.catalog-category-hero {
+  padding: var(--space-lg) 0 var(--space-2xl);
+  border-bottom: 1px solid rgba(74, 36, 24, 0.08);
+  margin-bottom: var(--space-lg);
+}
+
+.catalog-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: var(--space-xl);
+  font-size: 0.85rem;
+  color: var(--terracotta);
+}
+
+.catalog-back:hover { text-decoration: underline; }
+
+@media (max-width: 768px) {
+  .catalog { padding-top: calc(var(--navbar-height) + var(--space-md)); }
+  .catalog-nav { margin-bottom: var(--space-xl); }
+  .catalog-section-head { align-items: flex-start; }
+}

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cosy handmade slippers, sandals, house shoes and baby booties worked entirely by hand. 4 handmade pieces in the Crochet Footwear category.">
+  <title>Crochet Footwear — Crochet Catalog — Handmade Marketplace</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🧶</text></svg>">
+</head>
+<body class="catalog-page">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <!-- Logo -->
+      <a href="../index.html" class="navbar-logo" id="nav-logo">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 2C10 2 6 8 6 14c0 4 2 8 4 10 1 1 2 4 6 4s5-3 6-4c2-2 4-6 4-10C26 8 22 2 16 2z" stroke="#A96045" stroke-width="1.8" fill="none"/>
+          <path d="M12 14c0-2 2-6 4-6s4 4 4 6" stroke="#A96045" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <circle cx="16" cy="18" r="2" fill="#A96045"/>
+        </svg>
+        <span class="navbar-logo-text">Handmade Marketplace</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="navbar-nav" id="navbar-nav">
+        <li><a href="../index.html#hero" class="nav-link">Shop</a></li>
+        <li><a href="../index.html#categories" class="nav-link">Categories</a></li>
+        <li><a href="../index.html#creators" class="nav-link">Creators</a></li>
+        <li><a href="../index.html#why-handmade" class="nav-link">About</a></li>
+      </ul>
+
+      <!-- Actions -->
+      <div class="navbar-actions">
+        <!-- Search -->
+        <div class="navbar-search" id="navbar-search">
+          <input type="text" class="search-input" id="search-input" placeholder="Search handmade...">
+          <button class="icon-btn" id="search-toggle" aria-label="Search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+        </div>
+
+        <!-- Wishlist -->
+        <button class="icon-btn" id="wishlist-btn" aria-label="Wishlist" onclick="showToast('Wishlist feature coming soon!', 'info')">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge" id="wishlist-badge">0</span>
+        </button>
+
+        <!-- Cart -->
+        <button class="icon-btn" id="cart-btn" aria-label="Shopping Cart" onclick="toggleCart()">
+          <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="badge" id="cart-badge">0</span>
+        </button>
+
+        <!-- Sell Button -->
+        <a href="../index.html#creator-cta" class="btn-sell">Sell Your Crafts</a>
+
+        <!-- User -->
+        <button class="icon-btn" id="user-btn" aria-label="Account" onclick="openAuthModal()">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+
+        <!-- Hamburger (mobile) -->
+        <div class="hamburger" id="hamburger" onclick="toggleMobileNav()" role="button" tabindex="0" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="../index.html#hero" class="nav-link">Shop</a>
+    <a href="../index.html#categories" class="nav-link">Categories</a>
+    <a href="../index.html#creators" class="nav-link">Creators</a>
+    <a href="../index.html#why-handmade" class="nav-link">About</a>
+    <a href="../index.html#creator-cta" class="btn-sell">Sell Your Crafts</a>
+  </div>
+
+
+  <main class="catalog">
+    <div class="container">
+      <nav class="catalog-breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="pages.html">Crochet Catalog</a></li>
+          <li aria-current="page"><span>Crochet Footwear</span></li>
+        </ol>
+      </nav>
+
+      <header class="catalog-category-hero">
+        <span class="section-label">Crochet catalog</span>
+        <h1 class="catalog-heading">Crochet Footwear</h1>
+        <p class="catalog-lede">Cosy handmade slippers, sandals, house shoes and baby booties worked entirely by hand.</p>
+        <div class="catalog-stats">
+          <span class="catalog-stat"><strong>4</strong> pieces</span>
+          <span class="catalog-stat">Handmade in small batches</span>
+        </div>
+      </header>
+
+<nav class="catalog-nav" aria-label="Crochet categories">
+  <a href="crochet-plushies.html">Plushies</a>
+  <a href="bags-cases-apparel.html">Bags, Cases &amp; Apparel</a>
+  <a href="wall-hangings-decor.html">Wall Hangings &amp; Decorative Items</a>
+  <a href="girls-boys-accessories.html">Girls&#39; &amp; Boys&#39; Accessories</a>
+  <a href="islamic-decorations.html">Islamic Decorations</a>
+  <a href="crochet-footwear.html" aria-current="page">Crochet Footwear</a>
+  <a href="blankets-throws.html">Blankets &amp; Throws</a>
+  <a href="crochet-jewelry.html">Crochet Jewelry</a>
+  <a href="doll-clothing-accessories.html">Doll Clothing &amp; Accessories</a>
+  <a href="home-desk-organizers.html">Home &amp; Desk Organizers</a>
+</nav>
+
+      <section class="catalog-section" aria-label="Crochet Footwear products">
+        <div class="products-grid" data-catalog-products="Crochet Footwear"></div>
+      </section>
+
+      <a class="catalog-back" href="pages.html">&larr; All crochet categories</a>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M16 2C10 2 6 8 6 14c0 4 2 8 4 10 1 1 2 4 6 4s5-3 6-4c2-2 4-6 4-10C26 8 22 2 16 2z" stroke="#A96045" stroke-width="1.8" fill="none"/>
+              <path d="M12 14c0-2 2-6 4-6s4 4 4 6" stroke="#A96045" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <circle cx="16" cy="18" r="2" fill="#A96045"/>
+            </svg>
+            Handmade Marketplace
+          </div>
+          <p class="footer-tagline">Made for makers. Loved by people.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.182-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.425 1.808-2.425.853 0 1.265.64 1.265 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.177-4.068-2.845 0-4.515 2.135-4.515 4.34 0 .859.331 1.781.745 2.282a.3.3 0 0 1 .069.288l-.278 1.133c-.044.183-.145.222-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.527-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z" fill="currentColor"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Marketplace</h4>
+          <a href="pages.html">Shop All</a>
+          <a href="pages.html#catalog-categories">Categories</a>
+          <a href="#">Featured Products</a>
+          <a href="#">New Arrivals</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Creators</h4>
+          <a href="#">Become a Creator</a>
+          <a href="#">Creator Stories</a>
+          <a href="#">Seller Dashboard</a>
+          <a href="#">Help Center</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Handmade Marketplace. All rights reserved.</span>
+        <span class="footer-bottom-motto">Made for makers. Loved by people.</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3 class="cart-title">Your Cart</h3>
+      <button class="cart-close" onclick="toggleCart()">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- Populated by JS -->
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display:none;">
+      <div class="cart-total">
+        <span class="cart-total-label">Subtotal</span>
+        <span class="cart-total-price" id="cart-total">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-lg" onclick="showToast('Checkout feature coming soon!', 'info')">Proceed to Checkout</button>
+    </div>
+  </div>
+
+
+  <!-- ===== AUTH MODAL ===== -->
+  <div class="auth-modal" id="auth-modal">
+    <div class="auth-modal-overlay" onclick="closeAuthModal()"></div>
+    <div class="auth-modal-content">
+      <button class="auth-close" onclick="closeAuthModal()">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <!-- Login Form -->
+      <div id="auth-login">
+        <h2 class="auth-heading">Welcome Back</h2>
+        <p class="auth-subtext">Sign in to your Handmade Marketplace account.</p>
+        <form class="auth-form" onsubmit="handleLogin(event)">
+          <div class="form-group">
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" placeholder="Enter your password" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="margin-top:8px;">Sign In</button>
+        </form>
+        <p class="auth-switch">Don't have an account? <a onclick="switchAuth('signup')">Create one</a></p>
+      </div>
+
+      <!-- Signup Form -->
+      <div id="auth-signup" style="display:none;">
+        <h2 class="auth-heading">Join the Community</h2>
+        <p class="auth-subtext">Create your Handmade Marketplace account.</p>
+        <form class="auth-form" onsubmit="handleSignup(event)">
+          <div class="form-group">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="signup-email">Email</label>
+            <input type="email" id="signup-email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="signup-password">Password</label>
+            <input type="password" id="signup-password" placeholder="Create a password" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="margin-top:8px;">Create Account</button>
+        </form>
+        <p class="auth-switch">Already have an account? <a onclick="switchAuth('login')">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- ===== TOAST CONTAINER ===== -->
+  <div class="toast-container" id="toast-container"></div>
+
+
+  <script src="../app.js"></script>
+  <script src="catalog-data.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>
