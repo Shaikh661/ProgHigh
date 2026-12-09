@@ -36,3 +36,56 @@ product id | file in this project | original file
 38 | images/products/sculpture/product-011/ceramic-glasses-holder-1.jpg | sculpture assets/Ceramic Glasses Holder Sculpture_pic1.jpg
 39 | images/products/sculpture/product-012/red-dragon-wall-1.jpg | sculpture assets/Red Dragon Wall Sculpture_pic1.jpg
 40 | images/products/sculpture/product-013/red-number-7-bowl-1.jpg | sculpture assets/Red Number 7 Decorative Ceramic Bowl_pic1.jpg
+
+--- Jewelry, Pottery & Bracelets (copied byte-for-byte from jewelry.zip / pottery.zip / bracelet.zip, only renamed/moved) ---
+Pottery: the supplied list numbers two products "18"; they are kept as separate listings (id 69 = product-018 Face Shaped Ceramic Mugs, id 70 = product-019 Ceramic Avatar Tea Cup Set).
+41 | images/products/jewelry/product-001/gold-wire-wrapped-shell-pendant-1.jpg | jewelry/Gold Wire Wrapped Shell Pendant Necklace_pic1.jpg
+42 | images/products/jewelry/product-002/dangled-spiral-ring-1.jpg | jewelry/Dangled Spiral Ring_pic1.jpg
+43 | images/products/jewelry/product-003/wire-wrapped-sea-glass-pendant-1.jpg | jewelry/Wire Wrapped Sea Glass Pendant Necklace_pic1.jpg
+44 | images/products/jewelry/product-004/celestial-charm-necklace-set-1.jpg | jewelry/Celestial Charm Necklace Set_pic1.jpg
+45 | images/products/jewelry/product-005/colorful-stone-beaded-bracelet-1.jpg | jewelry/Colorful Stone Beaded Bracelet_pic1.jpg
+46 | images/products/jewelry/product-006/gold-heart-pendant-necklace-1.jpg | jewelry/Gold Heart Pendant Necklace_pic1.jpg
+47 | images/products/jewelry/product-007/gold-tone-monstera-leaf-earrings-1.jpg | jewelry/Gold Tone Monstera Leaf Earrings_pic1.jpg
+48 | images/products/jewelry/product-008/handmade-brass-rings-set-1.jpg | jewelry/Handmade Brass Rings Set_pic1.jpg
+49 | images/products/jewelry/product-009/melting-clock-dangle-earrings-1.jpg | jewelry/Whimsical Gold Melting Clock Dangle Earrings_pic1.jpg
+50 | images/products/jewelry/product-010/lake-superior-stone-necklace-1.jpg | jewelry/Wire Wrapped Lake Superior Stone Necklace_pic1.jpg
+51 | images/products/jewelry/product-011/spiral-wire-wrapped-shell-pendant-1.jpg | jewelry/Spiral Wire Wrapped Shell Pendant Necklace_pic1.jpg
+52 | images/products/pottery/product-001/blue-mosaic-ashtray-1.jpg | pottery/Blue Mosaic Ceramic Ashtray_pic1.jpg
+53 | images/products/pottery/product-002/colorful-hacienda-pots-1.jpg | pottery/Colorful Hacienda Ceramic Pots_pic1.jpg
+54 | images/products/pottery/product-003/earth-tone-dinnerware-set-1.jpg | pottery/Earth Tone Ceramic Dinnerware Set_pic1.jpg
+55 | images/products/pottery/product-004/blue-striped-snack-bowls-1.jpg | pottery/Blue Striped Ceramic Snack Bowls_pic1.jpg
+56 | images/products/pottery/product-005/wooden-spoon-and-ceramic-rest-set-1.jpg | pottery/Wooden Spoon and Ceramic Rest Set_pic1.jpg
+57 | images/products/pottery/product-006/green-leaf-soap-dish-1.jpg | pottery/Green Leaf Ceramic Soap Dish_pic1.jpg
+58 | images/products/pottery/product-007/ceramic-sponge-holder-1.jpg | pottery/Ceramic Sponge Holder_pic1.jpg
+59 | images/products/pottery/product-008/hand-painted-decorative-plate-1.jpg | pottery/Hand Painted Decorative Ceramic Plate_pic1.jpg
+60 | images/products/pottery/product-009/stacked-bamboo-style-vase-1.jpg | pottery/Stacked Bamboo Style Ceramic Vase_pic1.jpg
+61 | images/products/pottery/product-010/blue-ceramic-tea-set-1.jpg | pottery/Blue Ceramic Tea Set_pic1.jpg
+62 | images/products/pottery/product-011/blue-swirl-bowl-set-1.jpg | pottery/Blue Swirl Ceramic Bowl Set_pic1.jpg
+63 | images/products/pottery/product-012/textured-blue-bowls-1.jpg | pottery/Textured Blue Ceramic Bowls_pic1.jpg
+64 | images/products/pottery/product-013/textured-tumbler-set-1.jpg | pottery/Textured Ceramic Tumbler Set_pic1.jpg
+65 | images/products/pottery/product-014/terracotta-mosquito-coil-holder-1.jpg | pottery/Terracotta Mosquito Coil Holder_pic1.jpg
+66 | images/products/pottery/product-015/blue-glazed-bowl-set-1.jpg | pottery/Blue Glazed Ceramic Bowl Set_pic1.jpg
+67 | images/products/pottery/product-016/blue-drip-glaze-planter-1.jpg | pottery/Blue Drip Glaze Ceramic Planter_pic1.jpg
+68 | images/products/pottery/product-017/scalloped-candle-holder-1.jpg | pottery/Scalloped Ceramic Candle Holder_pic1.jpg
+69 | images/products/pottery/product-018/face-shaped-mugs-1.jpg | pottery/Face Shaped Ceramic Mugs_pic1.jpg
+70 | images/products/pottery/product-019/avatar-tea-cup-set-1.jpg | pottery/Ceramic_Avatar_tea_cup_set_pic1.jpg
+71 | images/products/bracelets/product-001/italian-charm-bracelet-1.jpg | bracelet/Product_1_Italian_Charm_Bracelet_pic1.jpg
+72 | images/products/bracelets/product-002/crochet-friendship-bracelets-1.jpg | bracelet/Product_2_Crochet_Friendship_Bracelets_pic1.jpg
+73 | images/products/bracelets/product-003/avatar-four-nation-bracelet-1.jpg | bracelet/Product_3_Avatar_Four_Nation_Bracelet_pic1.jpg
+74 | images/products/bracelets/product-004/bohemian-macrame-stacking-set-1.jpg | bracelet/Product_4_Bohemian_Macrame_Stacking_Bracelet_Set_pic1.jpg
+75 | images/products/bracelets/product-005/blue-white-woven-friendship-bracelets-1.jpg | bracelet/Product_5_Blue_and_White_Woven_Friendship_Bracelets_pic1.jpg
+76 | images/products/bracelets/product-006/dainty-crystal-beaded-bracelet-1.jpg | bracelet/Product_6_Dainty_Crystal_Beaded_Bracelet_pic1.jpg
+77 | images/products/bracelets/product-007/italian-charm-bracelet-silver-1.jpg | bracelet/Product_7_Italian_Charm_Bracelet_Silver_pic1.jpg
+78 | images/products/bracelets/product-008/four-nation-symbol-pendant-bracelet-1.jpg | bracelet/Product_8_Four_Nation_Symbol_Pendant_Bracelet_pic1.jpg
+79 | images/products/bracelets/product-009/black-and-blue-beaded-bracelet-1.jpg | bracelet/Product_9_Black_and_Blue_Beaded_Bracelet_pic1.jpg
+80 | images/products/bracelets/product-010/multicolor-crystal-bracelet-stack-1.jpg | bracelet/Product_10_Multicolor_Crystal_Beaded_Bracelet_Stack_pic1.jpg
+81 | images/products/bracelets/product-011/colorful-seed-bead-bracelet-stack-1.jpg | bracelet/Product_11_Colorful_Seed_Bead_Bracelet_Stack_pic1.jpg
+82 | images/products/bracelets/product-012/italian-charm-bracelet-set-1.jpg | bracelet/Product_12_Italian_Charm_Bracelet_Set_pic1.jpg
+83 | images/products/bracelets/product-013/italian-charm-bracelet-flag-charms-1.jpg | bracelet/Product_13_Italian_Charm_Bracelet_with_Flag_Charms_pic1.jpg
+84 | images/products/bracelets/product-014/gold-italian-charm-bracelet-1.jpg | bracelet/Product_14_Gold_Italian_Charm_Bracelet_pic1.jpg
+85 | images/products/bracelets/product-015/brown-braided-cord-bracelet-1.jpg | bracelet/Product_15_Brown_Braided_Leather_Cord_Bracelet_pic1.jpg
+86 | images/products/bracelets/product-016/negarin-beaded-bracelet-1.jpg | bracelet/Product_16_Negarin_Beaded_Bracelet_pic1.jpg
+87 | images/products/bracelets/product-017/pool-night-billiard-ball-bracelet-1.jpg | bracelet/Product_17_Pool_Night_Billiard_Ball_Bracelet_pic1.jpg
+88 | images/products/bracelets/product-018/blue-seed-bead-bracelet-1.jpg | bracelet/Product_18_Blue_Seed_Bead_Bracelet_pic1.jpg
+89 | images/products/bracelets/product-019/minimalist-stone-bead-bracelet-1.jpg | bracelet/Product_19_Minimalist_Stone_Bead_Bracelet_pic1.jpg
+90 | images/products/bracelets/product-020/celestial-crystal-beaded-bracelet-1.jpg | bracelet/Product_20_Celestial_Crystal_Beaded_Bracelet_pic1.jpg

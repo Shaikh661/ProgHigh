@@ -299,24 +299,28 @@
                 </div>
 
                 <div class="categories-grid" id="categories-grid">
-                    <!-- Jewelry -->
-                    <div
-                        class="category-card reveal reveal-delay-1"
-                        onclick="filterByCategory('Jewelry')"
+                    <!-- Jewelry (has its own catalogue page) -->
+                    <a
+                        class="category-card category-card--catalogue reveal reveal-delay-1"
+                        href="jewelry.html"
+                        aria-label="Explore the Jewelry category"
                     >
                         <img
-                            src="images/cat_jewelry.jpg"
-                            alt="Handmade Jewelry"
+                            src="images/products/jewelry/product-006/gold-heart-pendant-necklace-1.jpg"
+                            alt="Gold heart pendant necklace"
                             class="category-card-image"
                             loading="lazy"
+                            style="object-position:center 55%"
                         />
                         <div class="category-card-content">
                             <h3 class="category-card-name">Jewelry</h3>
-                            <span class="category-card-count"
-                                >1,240 products</span
+                            <span class="category-card-count" data-category-count="jewelry"
+                                ></span
                             >
+                            <p class="category-card-desc">Necklaces, rings, earrings and little accessories.</p>
+                            <span class="category-card-cta">Explore Category &rarr;</span>
                         </div>
-                    </div>
+                    </a>
 
                     <!-- Home Decor -->
                     <div
@@ -337,24 +341,28 @@
                         </div>
                     </div>
 
-                    <!-- Pottery -->
-                    <div
-                        class="category-card reveal reveal-delay-3"
-                        onclick="filterByCategory('Pottery')"
+                    <!-- Pottery (has its own catalogue page) -->
+                    <a
+                        class="category-card category-card--catalogue reveal reveal-delay-3"
+                        href="pottery.html"
+                        aria-label="Explore the Pottery category"
                     >
                         <img
-                            src="images/cat_pottery.jpg"
-                            alt="Handmade Pottery"
+                            src="images/products/pottery/product-002/colorful-hacienda-pots-1.jpg"
+                            alt="Colourful painted ceramic pots"
                             class="category-card-image"
                             loading="lazy"
+                            style="object-position:center 40%"
                         />
                         <div class="category-card-content">
                             <h3 class="category-card-name">Pottery</h3>
-                            <span class="category-card-count"
-                                >760 products</span
+                            <span class="category-card-count" data-category-count="pottery"
+                                ></span
                             >
+                            <p class="category-card-desc">Bowls, mugs, planters and glazed everyday pieces.</p>
+                            <span class="category-card-cta">Explore Category &rarr;</span>
                         </div>
-                    </div>
+                    </a>
 
                     <!-- Art & Prints -->
                     <div
@@ -521,6 +529,28 @@
                             <span class="category-card-cta">Explore Category &rarr;</span>
                         </div>
                     </a>
+
+                    <!-- Bracelets (has its own catalogue page) -->
+                    <a
+                        class="category-card category-card--catalogue reveal reveal-delay-3"
+                        href="bracelets.html"
+                        aria-label="Explore the Bracelets category"
+                    >
+                        <img
+                            src="images/products/bracelets/product-011/colorful-seed-bead-bracelet-stack-1.jpg"
+                            alt="Rainbow seed bead bracelets stacked on a forearm"
+                            class="category-card-image"
+                            loading="lazy"
+                        />
+                        <div class="category-card-content">
+                            <h3 class="category-card-name">Bracelets</h3>
+                            <span class="category-card-count" data-category-count="bracelets"
+                                ></span
+                            >
+                            <p class="category-card-desc">Beaded, woven and charm bracelets to stack and share.</p>
+                            <span class="category-card-cta">Explore Category &rarr;</span>
+                        </div>
+                    </a>
                 </div>
             </div>
         </section>
@@ -550,6 +580,7 @@
                             <option value="Woodcraft">Woodcraft</option>
                             <option value="Crochet">Crochet</option>
                             <option value="Sculpture">Sculpture</option>
+                            <option value="Bracelets">Bracelets</option>
                         </select>
                         <select
                             class="filter-select"

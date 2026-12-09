@@ -1,6 +1,6 @@
 /* ===================================================
    CATEGORY CATALOGUE PAGES — search / filter / sort / render
-   Runs on crochet.html and sculpture.html. Depends on app.js
+   Runs on every catalogue page (crochet, sculpture, jewelry, pottery, bracelets). Depends on app.js
    (productsData, productCardHTML, productUrl, wishlist + cart).
    =================================================== */
 (function () {

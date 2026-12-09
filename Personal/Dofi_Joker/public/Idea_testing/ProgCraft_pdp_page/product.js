@@ -622,7 +622,7 @@
      RELATED PRODUCTS
      --------------------------------------------------- */
   function renderRelatedProducts(product) {
-    const related = productsData.filter(p => p.category === product.category && p.id !== product.id);
+    const related = productsData.filter(p => p.categoryId === product.categoryId && p.status === 'active' && p.id !== product.id);
 
     return `
       <section class="pdp-related" aria-labelledby="pdp-related-title">

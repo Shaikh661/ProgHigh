@@ -2504,9 +2504,10 @@ a.category-card { display: block; color: inherit; }
   outline-offset: 3px;
 }
 
-/* Ten categories divide evenly into five columns on wide screens */
+/* Eleven categories: five columns on wide screens, last card centred on its own row */
 @media (min-width: 1025px) {
   .categories-grid { grid-template-columns: repeat(5, 1fr); }
+  .categories-grid > .category-card:last-child:nth-child(5n+1) { grid-column: 3; }
 }
 
 @media (max-width: 480px) {
