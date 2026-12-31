@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProgCal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <h1 class="brand"><span class="brand-mark"></span>ProgCal</h1>
+    <nav class="year-switcher" aria-label="Year">
+      <button id="prev-year" aria-label="Previous year">&#8249;</button>
+      <strong id="year-label"></strong>
+      <button id="next-year" aria-label="Next year">&#8250;</button>
+    </nav>
+  </header>
+
+  <div class="category-bar">
+    <span class="category-title">Categories</span>
+    <div id="category-list" class="button-row"></div>
+    <button id="more-button" class="chip dotted">More...</button>
+    <button id="add-category" class="chip dashed" aria-label="Add category">+</button>
+  </div>
+
+  <main class="calendar-scroll"><div id="calendar" class="calendar"></div></main>
+
+  <div id="more-menu" class="popup more-menu" hidden></div>
+
+  <form id="event-editor" class="popup editor" hidden>
+    <div class="popup-head">
+      <span id="date-label" class="date-label"></span>
+      <button type="button" class="close-button" aria-label="Close">&#10005;</button>
+    </div>
+    <input id="event-name" class="text-input" placeholder="Name it" autocomplete="off" aria-label="Event name">
+    <div id="editor-categories" class="button-row"></div>
+    <div class="button-row">
+      <button id="submit-button" class="primary">Add &#8629;</button>
+      <button type="button" id="delete-event" class="danger">Delete</button>
+    </div>
+  </form>
+
+  <section id="category-panel" class="popup category-panel" hidden>
+    <div class="popup-head">
+      <span>Edit category</span>
+      <div id="mode-switch" class="mode-switch">
+        <button data-mode="on">On</button><button data-mode="mute">Mute</button><button data-mode="off">Off</button>
+      </div>
+      <button class="close-button" aria-label="Close">&#10005;</button>
+    </div>
+    <input id="category-name" class="text-input" aria-label="Category name">
+    <p>Shape and colour</p>
+    <div id="swatches" class="button-row"></div>
+    <p id="event-count"></p>
+    <button id="delete-category" class="danger">Delete category</button>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
